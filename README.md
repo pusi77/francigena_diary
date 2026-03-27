@@ -1,3 +1,5 @@
+![Vibe Warning](https://img.shields.io/badge/WARNING-vibe_coded-red?style=for-the-badge&logoColor=white)
+
 # Francigena Diary Bot
 
 A lightweight, self-hosted Telegram bot that collects daily notes (text and voice messages) during a Via Francigena hike and generates polished diary entries every night using local AI.
